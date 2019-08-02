@@ -1,4 +1,8 @@
-#!/bin/bash
+```#!/bin/bash
+
+# this script assumes you have:
+   1) Spack installed, alongside the Spack gperf module
+   2) Autoreconfig installed
 
 # config and install nanox runtime library
 spack load gperf
@@ -20,4 +24,4 @@ export PATH=$MERCURIUM/bin:$PATH
 
 # compile and run test OpenMP program with nondeter pragma
 mcc -o test --openmp mytest.c
-./test
+./test```
