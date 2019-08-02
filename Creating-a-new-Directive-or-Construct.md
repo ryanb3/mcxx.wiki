@@ -1,6 +1,4 @@
-# Creating a new Directive or Construct
-
-## Modify the following 3 files
+# Modify the following 3 files
 
 ## Core files:
 
