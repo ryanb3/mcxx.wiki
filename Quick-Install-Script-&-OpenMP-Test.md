@@ -2,8 +2,8 @@
 #!/bin/bash
 
 # this script assumes you have:
-   1) Spack installed, alongside the Spack gperf module
-   2) Autoreconfig installed
+#   1) Spack installed, alongside the Spack gperf module
+#   2) Autoreconfig installed
 
 # config and install nanox runtime library
 spack load gperf
